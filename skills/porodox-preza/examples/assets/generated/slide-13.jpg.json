@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "output": "D:\\Program Files\\LM Studio\\porodox-preza\\examples\\assets\\generated\\slide-13.jpg",
+  "provider": "procedural-fallback",
+  "model": "procedural",
+  "prompt": "abstract presentation illustration for slide 'Один фокус на слайд', theme: Ключевая цифра, palette matching the 'midnight' theme, presentation slide visual, clean modern style, no text, no letters, no logos, no people, abstract geometric composition, soft gradients, premium minimal design, no text, no text, no letters",
+  "seed": 20,
+  "width": 768,
+  "height": 432,
+  "watermark": false,
+  "note": "Offline abstract background; not an AI-generated image",
+  "fallback_reason": "requested"
+}

@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "output": "D:\\Program Files\\LM Studio\\porodox-preza\\examples\\assets\\generated\\slide-10.jpg",
+  "provider": "procedural-fallback",
+  "model": "procedural",
+  "prompt": "subtle abstract background illustration for a business presentation slide about 'Форматы и их роль', low contrast, soft gradients and geometric shapes, empty center for foreground content, generous negative space, theme: Сравнение, palette matching the 'midnight' theme, presentation slide visual, clean modern style, no text, no letters, no logos, no people, abstract geometric composition, soft gradients, premium minimal design, no text, no text, no letters",
+  "seed": 17,
+  "width": 768,
+  "height": 432,
+  "watermark": false,
+  "note": "Offline abstract background; not an AI-generated image",
+  "fallback_reason": "requested"
+}
